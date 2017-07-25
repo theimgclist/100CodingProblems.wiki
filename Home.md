@@ -7,3 +7,41 @@ Most part of it was spent on coding the solution in Python since it has been a l
 I switched from using Scanner to BufferedReader for taking inputs since I came to know that Scanner is comparatively slower.  
 I came to know I can use emulate in Python for having both index and value of list items whereas range can be used when only the indices are required.  
 
+**[[http://www.geeksforgeeks.org/longest-increasing-subsequence/]]**  
+The dynamic programming paradigm has two properties: once is **overlapping subproblems**(Fibonacci is an example for this) and the other is **optimal substructure**.  
+In optimal substructure problems, the overall solution can be built by constructing/using the solutions of its subproblems.  
+In this problem, we will be solving longest increasing subsequence.  
+Click the above url for problem description.  
+**range()** function in Python:  
+* range(0,10) -> iterates from 0 to 9
+* range(0,10,2) -> iterates from 0 to 9 with step = 2
+* range(10, 0, -1) -> iterates backwards from 10 to 1  
+
+We have old style formatting for print() function in Python:
+* %d,%s,%f are format specifiers for integers, strings, floats respectively
+* we can add place holders in print method with the above format specifiers
+* The variables that contain the actual data can be specified using **%(comma separated variables)**  
+
+Python can return multiple values to the calling function.  
+    return 10, "Hello"  
+
+we can use int(), str() to convert int to string and string to int respectively.  
+
+We dont have increment and decrement operators in Python(++,--). +=, -= can be used instead.  
+This answer [[https://stackoverflow.com/a/3654936/3464843]] explains why!  
+
+We dont have **||, &&, !** kind of logical operators in python. We should use **or and not** for the same.  
+This might have been done for better readability.  
+
+Use len(list) to know the length of the list. Add items to array or list using list.append().  
+
+
+
+
+
+ 
+
+
+
+
+
