@@ -39,7 +39,15 @@ Use len(list) to know the length of the list. Add items to array or list using l
 **[[http://www.geeksforgeeks.org/dynamic-programming-set-4-longest-common-subsequence/]]**  
 The video tutorial in geeksforgeeks problem page gives a good intuition on how to solve this problem using tabulation.  
 We use **.length** for finding length of character/ numeric arrays.  
-For strings, we should use **length()** method.
+For strings, we should use **length()** method.  
+**lcs = [[None]*(len2 + 1) for i in range(len1 + 1)]** , here we are creating a 2 dimensional array.  
+We have len1 + 1 number of rows, for each of which we have len2 + 1 number of columns.  
+    "".join(sequence) -> we have a variable called sequence to which we added characters in each iteration.  
+When we print it, we get a list of characters.  
+To get it as a string, we use the above join method.  
+We have max() function in Python to find the max of several values.  
+We used while loop in this problem and used **and** as operator instead of **&&**.  
+	
 
 
 
