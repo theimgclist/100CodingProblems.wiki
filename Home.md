@@ -36,6 +36,11 @@ This might have been done for better readability.
 Use len(list) to know the length of the list. Add items to array or list using list.append().  
 
 
+**[[http://www.geeksforgeeks.org/dynamic-programming-set-4-longest-common-subsequence/]]**  
+The video tutorial in geeksforgeeks problem page gives a good intuition on how to solve this problem using tabulation.  
+We use **.length** for finding length of character/ numeric arrays.  
+For strings, we should use **length()** method.
+
 
 
 
