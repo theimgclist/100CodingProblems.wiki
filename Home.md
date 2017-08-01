@@ -47,14 +47,8 @@ When we print it, we get a list of characters.
 To get it as a string, we use the above join method.  
 We have max() function in Python to find the max of several values.  
 We used while loop in this problem and used **and** as operator instead of **&&**.  
-	
 
-
-
-
- 
-
-
-
-
+[[http://www.geeksforgeeks.org/dynamic-programming-set-5-edit-distance/]]  
+In Java, Math.min() and Math.max() will take two arguments.  
+In Python, max() and min() are not limited to two arguments.  
 
