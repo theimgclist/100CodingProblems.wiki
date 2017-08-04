@@ -52,3 +52,13 @@ We used while loop in this problem and used **and** as operator instead of **&&*
 In Java, Math.min() and Math.max() will take two arguments.  
 In Python, max() and min() are not limited to two arguments.  
 
+**Memoization vs Tabulation:**  
+[[https://stackoverflow.com/a/6185005]]  
+Memoization is a term describing an optimization technique where you cache previously computed results, and return the cached result when the same computation is needed again.  
+When you solve a dynamic programming problem using tabulation you solve the problem "bottom up", i.e., by solving all related sub-problems first, typically by filling up an n-dimensional table. Based on the results in the table, the solution to the "top" / original problem is then computed.  
+If you use memoization to solve the problem you do it by maintaining a map of already solved sub problems. You do it "top down" in the sense that you solve the "top" problem first (which typically recurses down to solve the sub-problems).  
+If all subproblems must be solved at least once, a bottom-up dynamic-programming algorithm usually outperforms a top-down memoized algorithm by a constant factor  
+No overhead for recursion and less overhead for maintaining table  
+There are some problems for which the regular pattern of table accesses in the dynamic-programming algorithm can be exploited to reduce the time or space requirements even further  
+If some subproblems in the subproblem space need not be solved at all, the memoized solution has the advantage of solving only those subproblems that are definitely required  
+
