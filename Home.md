@@ -64,4 +64,13 @@ If some subproblems in the subproblem space need not be solved at all, the memoi
 
 **1 if a > b else -1** Python's ternary pair operator equivalent. Checks the condition, assign 1 if true, -1 otherwise.  
  
+b = Arrays.copyOf(a, a.length);
+Arrays.fill(arrayName, value);
 
+for i in range(places): 
+   temp = []                                    
+   for j in range(places): 
+       temp.append(int(input()))
+       dist.append(row_list)
+  	
+matrix = [[]] --> initialize a 2D array
