@@ -73,4 +73,12 @@ for i in range(places):
        temp.append(int(input()))
        dist.append(row_list)
   	
-matrix = [[]] --> initialize a 2D array
+matrix = [[]] --> initialize a 2D array  
+
+len(str) -> find length of the string	
+While initializing boolean values, use the syntax: bool_var = True  
+sys.maxsize and -sys.maxsize are Python's equivalents of INTEGER.MAX and INTERGER.MIN  
+Instead of waiting until the end of program to compile, do it in stages. 
+Once after input, once after functions and once for everything.  
+
+
