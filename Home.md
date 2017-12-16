@@ -74,11 +74,21 @@ for i in range(places):
        dist.append(row_list)
   	
 matrix = [[]] --> initialize a 2D array  
-
+ 
+[http://www.geeksforgeeks.org/dynamic-programming-set-17-palindrome-partitioning/]    
 len(str) -> find length of the string  
 While initializing boolean values, use the syntax: bool_var = True  
 sys.maxsize and -sys.maxsize are Python's equivalents of INTEGER.MAX and INTERGER.MIN  
 Instead of waiting until the end of program to compile, do it in stages.  
 Once after input, once after functions and once for everything.   
+In python you dont need str.charAt() for accessing a particular index. It can be accessed directly using the index like in arrays.  
+I declared a variable outside try, inside try block i gave it the size and then initialized it,  
+when i tried using it outside try, it was saying it wasnt initialized. maybe it doesnt work done like that?  
+I spent hours trying to find why im getting a null pointer exception.  	
+All i had to was ask, "Why and when will i get a null pointer exception?"  	
+When Im trying to access something that contains null.  
+It was clearly showing which line, all I had to do was change isPal[0][i] to isPal[0][i] != null.  
+On an other day I would have fixed it in a minute. But today, I'm just not able to focus.  	
+	
 
 
