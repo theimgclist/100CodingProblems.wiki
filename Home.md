@@ -75,7 +75,7 @@ for i in range(places):
   	
 matrix = [[]] --> initialize a 2D array  
  
-[http://www.geeksforgeeks.org/dynamic-programming-set-17-palindrome-partitioning/]    
+**[[http://www.geeksforgeeks.org/dynamic-programming-set-17-palindrome-partitioning/]]**     
 len(str) -> find length of the string  
 While initializing boolean values, use the syntax: bool_var = True  
 sys.maxsize and -sys.maxsize are Python's equivalents of INTEGER.MAX and INTERGER.MIN  
