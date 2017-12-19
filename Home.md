@@ -92,7 +92,7 @@ On an other day I would have fixed it in a minute. But today, I'm just not able 
 
 **[[http://www.geeksforgeeks.org/dynamic-programming-set-18-partition-problem/]]**  
 set.append(int(input())) one way to take input of list of items.  
-if we are using array indexed way to take input of list, then initialize the array before. 
+if we are using array indexed way to take input of list, then initialize the array.  
 sum(list) -> returns the total of list.   
 Start with base cases and terminating cases.  
 Start with basic/simple model/approach.  
