@@ -104,11 +104,12 @@ Once after each function definition and once after putting together everything.
 **[[http://www.geeksforgeeks.org/dynamic-programming-set-18-word-wrap/]]**   
 
 ```text.split()``` -> split text into words.   
-do while in Python:  
+do while in Python:   
 ```flag = True  
 while flag or condition:   
     flag = False  
-    CODE HERE  ```
+    CODE HERE  ```  
+
 Java like string builder in Python:  
 ```data=""
 data += "text here"```  
