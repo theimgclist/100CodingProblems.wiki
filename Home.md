@@ -100,3 +100,14 @@ Once the algorithm is understood, go through wikipedia for more info.
 Even if you solve 1000 programs, there is no use if you dont dry run the code.  
 Dont wait until end of program to compile. Do it in stages, once after the code for taking inputs.  
 Once after each function definition and once after putting together everything.  
+
+**[[http://www.geeksforgeeks.org/dynamic-programming-set-18-word-wrap/]]**  
+text.split() -> split text into words.	
+do while in Python:   
+flag = True  
+while flag or condition:  
+    flag = False  
+    CODE HERE  
+Java like string builder in Python:  
+data=""
+data += "text here"  
