@@ -103,20 +103,20 @@ Once after each function definition and once after putting together everything.
 
 **[[http://www.geeksforgeeks.org/dynamic-programming-set-18-word-wrap/]]**   
 
-```text.split()``` -> split text into words.   
+``text.split()`` -> split text into words.   
 do while in Python:   
-```flag = True  
+``flag = True  
 while flag or condition:   
     flag = False  
-    CODE HERE  ```  
+    CODE HERE  ``  
 
 Java like string builder in Python:  
-```data=""
-data += "text here"```    
+``data=""
+data += "text here"``   
 
 **[[https://www.geeksforgeeks.org/dynamic-programming-set-20-maximum-length-chain-of-pairs/]]**   
 Different ways to make a dict using two arrays and sorting the dict as per the keys:   
-```keys = ['a','b','c','d'] 
+``keys = ['a','b','c','d'] 
 values = [1,2,3,4] 
 d = {}
 d = dict(zip(keys, values))
@@ -132,7 +132,7 @@ for key in keylist:
 
 import operator
 x = {1: 2, 3: 4, 4: 3, 2: 1, 0: 0}
-sorted_x = sorted(x.items(), key=operator.itemgetter(0))'''
+sorted_x = sorted(x.items(), key=operator.itemgetter(0))``
 
 print("Maximum chain that can be formed using the given pairs is %d"%maxlenchain(data,len(data)) ->method call inside print, it needs % just like variables.   
 Coded my first program in Python using a class.	  	
