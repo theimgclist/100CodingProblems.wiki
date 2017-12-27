@@ -142,6 +142,9 @@ x = {1: 2, 3: 4, 4: 3, 2: 1, 0: 0}
 sorted_x = sorted(x.items(), key=operator.itemgetter(0))
 ```
 
-print("Maximum chain that can be formed using the given pairs is %d"%maxlenchain(data,len(data)) ->method call inside print, it needs % just like variables.   
-Coded my first program in Python using a class.	  	
-It didnt need the condition check if __name__=="__main__".	
+```
+print("Maximum chain that can be formed using the given pairs is %d"%maxlenchain(data,len(data))
+```
+->method call inside print, it needs % just like variables.   
+Coded my first program in Python using a class.    	
+It didnt need the condition check ```if __name__=="__main__".```
