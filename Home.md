@@ -147,4 +147,16 @@ print("Maximum chain that can be formed using the given pairs is %d"%maxlenchain
 ```
 ->method call inside print, it needs % just like variables.   
 Coded my first program in Python using a class.    	
-It didnt need the condition check ```if __name__=="__main__".```
+It didnt need the condition check:   
+```
+if __name__=="__main__"
+```     
+[[https://www.geeksforgeeks.org/dynamic-programming-building-bridges/]]   
+[[https://www.pythoncentral.io/how-to-sort-a-list-tuple-or-object-with-sorted-in-python/]]  
+-> has good examples explaining how to do sorting in Python for different data structures.	
+```
+cities = [[6,2],[4,3],[2,6],[1,5]]
+cities.sort(key=lambda x: x[0]) #sorting the list of lists based on the 1st element of each list
+cities[0][1] # access the 2nd element of the list at index 0, that is 2
+```
+
