@@ -158,5 +158,12 @@ if __name__=="__main__"
 cities = [[6,2],[4,3],[2,6],[1,5]]
 cities.sort(key=lambda x: x[0]) #sorting the list of lists based on the 1st element of each list
 cities[0][1] # access the 2nd element of the list at index 0, that is 2
-```
-
+```     
+[[https://www.geeksforgeeks.org/dynamic-programming-set-21-box-stacking-problem/]]    
+[[https://github.com/mission-peace/interview/blob/master/python/dynamic/boxstacking.py]]   
+I used the code from above link and used it as it is(I wasnt that lazy to copy paste it though, I typed).   
+It used permutations collections of Python, something that I didn't know.   
+I learnt few new things through the code, permutations as already mentioned.   
+yield which is used along with Python generators.   
+Using sort method with a lambda function(this I tried in the before problem for bridge building).   
+[[https://www.pythoncentral.io/python-generators-and-yield-keyword/]] -> explains generators and yield with examples.  
