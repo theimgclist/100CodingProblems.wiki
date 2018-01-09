@@ -166,4 +166,10 @@ It used permutations collections of Python, something that I didn't know.
 I learnt few new things through the code, permutations as already mentioned.   
 yield which is used along with Python generators.   
 Using sort method with a lambda function(this I tried in the before problem for bridge building).   
-[[https://www.pythoncentral.io/python-generators-and-yield-keyword/]] -> explains generators and yield with examples.  
+[[https://www.pythoncentral.io/python-generators-and-yield-keyword/]] -> explains generators and yield with examples.    
+
+[[https://www.geeksforgeeks.org/ugly-numbers/]]      
+```
+array = [0] * n # another way of initializing an array of n elements   
+a = b = c = 0 # declare and initialize more than one variable at once with same value   
+```
