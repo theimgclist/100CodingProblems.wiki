@@ -172,4 +172,8 @@ Using sort method with a lambda function(this I tried in the before problem for 
 ```
 array = [0] * n # another way of initializing an array of n elements   
 a = b = c = 0 # declare and initialize more than one variable at once with same value   
-```
+```    
+[[https://www.geeksforgeeks.org/longest-palindrome-substring-set-1/]]    
+```Python
+x[2:5] # take a string x, slice it from the index 2 till 5(excluded)   
+```  
