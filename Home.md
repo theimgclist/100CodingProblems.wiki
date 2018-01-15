@@ -177,3 +177,6 @@ a = b = c = 0 # declare and initialize more than one variable at once with same 
 ```Python
 x[2:5] # take a string x, slice it from the index 2 till 5(excluded)   
 ```  
+
+[[https://www.geeksforgeeks.org/dynamic-programming-set-23-bellman-ford-algorithm/]]   
+This problem is coded using a Class in Python.  
