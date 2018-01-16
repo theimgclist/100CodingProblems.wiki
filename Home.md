@@ -189,7 +189,7 @@ read = fileinput.input()
 testcases = int(read.readline())
 for testcase in range(1,testcases+1) :
 	S, K = read.readline().split()
-# Above piece of code can be used to taking input for GCJ.  
+# Above piece of code can be used to take input for GCJ.  
 print("Case #{}: {}".format(testcase,flips)) # no need to specify %s or % d   
 ```  
 
