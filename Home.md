@@ -179,4 +179,17 @@ x[2:5] # take a string x, slice it from the index 2 till 5(excluded)
 ```  
 
 [[https://www.geeksforgeeks.org/dynamic-programming-set-23-bellman-ford-algorithm/]]   
-This problem is coded using a Class in Python.  
+This problem is coded using a Class in Python.     
+
+[[https://code.google.com/codejam/contest/3264486/dashboard#s=p0&a=0]]   
+Method definition should be present before method call.    
+```Python  
+import fileinput
+read = fileinput.input()
+testcases = int(read.readline())
+for testcase in range(1,testcases+1) :
+	S, K = read.readline().split()
+# Above piece of code can be used to taking input for GCJ.  
+print("Case #{}: {}".format(testcase,flips)) # no need to specify %s or % d   
+```  
+
