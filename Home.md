@@ -193,3 +193,10 @@ for testcase in range(1,testcases+1) :
 print("Case #{}: {}".format(testcase,flips)) # no need to specify %s or % d   
 ```  
 
+[[https://code.google.com/codejam/contest/3264486/dashboard#s=p1]]   
+```Python  
+elif(all(x == n[0] for x in n)) # to see if all characters in a string are same  
+return int(n)  # if not converted to int, number will be returned with trailing 0s if any  
+```  
+
+
