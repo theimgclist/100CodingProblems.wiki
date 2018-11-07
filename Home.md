@@ -199,4 +199,15 @@ elif(all(x == n[0] for x in n)) # to see if all characters in a string are same
 return int(n)  # if not converted to int, number will be returned with trailing 0s if any  
 ```  
 
+[[https://twitter.com/python_tip/status/1060083003794182144]]
+```
+people = ['Jane', 'John', 'Jiri'] 
+# Iterate through people 
+for p in people: 
+    print(p) 
+# iterate backwards 
+for p in reversed(people): 
+    print(p)
+reversed(people) == reversed(people) # (Why False? Because reversed returns an iterator,not a list)
+```
 
